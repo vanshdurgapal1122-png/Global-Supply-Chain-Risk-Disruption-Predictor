@@ -10,3 +10,7 @@ plotly
 folium
 streamlit-folium
 joblib
+feedparser
+requests
+shap
+matplotlib
